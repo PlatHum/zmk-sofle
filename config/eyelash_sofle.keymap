@@ -66,7 +66,6 @@ ZMK_BEHAVIOR(magic_shift_tap_action, mod_morph,
 )
 ZMK_BEHAVIOR(adaptive_shift_repeat, adaptive_key,
     bindings = <&sk LSHFT>;
-    repeat { trigger-keys = <A B C D E F G H I J K L M N O P Q R S T U V W X Y Z>; bindings = <&key_repeat>; max-prior-idle-ms = <1200>; strict-modifiers; };
 )
 ZMK_HOLD_TAP(magic_shift_hold_tap,
     bindings = <&kp>, <&magic_shift_tap_action>;
